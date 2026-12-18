@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm BlueAurora62 🌊
 
-<!--
-**BlueAurora62/BlueAurora62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Self-taught programmer.
 
-Here are some ideas to get you started:
+**Random fact:** I have rewritten this README more than once.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Right now:** Learning Java and Perl; Exploring open source.
+
+**Who am I:** Self-taught programmer · Python & PyTorch.
+
+**Off-screen:** Into space. Trying to keep the plants alive.
+
+**Curious about:** debugging, automation and side projects
+
+Have a good one!
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
